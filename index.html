@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MySite</div>
+        <nav>
+            <button class="menu-toggle">☰</button>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Our Responsive Website</h1>
+            <p>Experience seamless browsing across all devices</p>
+            <button class="cta-button">Learn More</button>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h2>Mobile First</h2>
+                <p>Designed with mobile devices in mind first, then scaled up for larger screens.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Flexible Layout</h2>
+                <p>Our layout adapts to any screen size for optimal viewing.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Fast Loading</h2>
+                <p>Optimized for performance on all network conditions.</p>
+            </div>
+        </section>
+
+        <section class="content">
+            <article>
+                <h2>Our Approach</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula.</p>
+                <p>Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor.</p>
+            </article>
+            <aside>
+                <h3>Latest News</h3>
+                <ul>
+                    <li>New mobile features launched</li>
+                    <li>Website performance improved</li>
+                    <li>Upcoming responsive design workshop</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 MySite. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript to toggle mobile menu
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
